@@ -1116,14 +1116,8 @@
   text-decoration: underline;
 }
 
-.cv-education-toggle__collapse,
-.cv-education-toggle[open] .cv-education-toggle__expand,
 .cv-education-toggle[open] + .cv-education-brief {
   display: none;
-}
-
-.cv-education-toggle[open] .cv-education-toggle__collapse {
-  display: inline;
 }
 
 .cv-education-brief {

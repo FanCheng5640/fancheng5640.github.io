@@ -14,7 +14,7 @@ Education
 ======
 
 <details class="cv-education-toggle">
-  <summary><span class="cv-education-toggle__expand">Show full education</span><span class="cv-education-toggle__collapse">Show concise education</span></summary>
+  <summary>Details</summary>
   <div class="cv-education">
     <section class="cv-education__item">
       <div class="cv-education__body">
