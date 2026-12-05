@@ -10,6 +10,18 @@ redirect_from:
 
 {% include base_path %}
 
+{% capture tel_aviv_logo %}
+<a class="cv-education__logo-link" href="http://en.wikipedia.org/wiki/Tel_Aviv_University" target="_blank" rel="noopener" title="Tel Aviv University">
+  <img class="cv-education__logo" src="/images/logos/tel-aviv-university-logo-cv.png" alt="Tel Aviv University logo" width="190" height="102" loading="lazy" decoding="async">
+</a>
+{% endcapture %}
+
+{% capture shanxi_logo %}
+<a class="cv-education__logo-link" href="https://en.wikipedia.org/wiki/Shanxi_University" target="_blank" rel="noopener" title="Shanxi University">
+  <img class="cv-education__logo" src="/images/logos/shanxi-university-logo-cv.png" alt="Shanxi University logo" width="260" height="88" loading="lazy" decoding="async">
+</a>
+{% endcapture %}
+
 <details class="cv-education-toggle">
   <summary><h1 id="education">Education <small>Details</small></h1></summary>
   <div class="cv-education">
@@ -22,9 +34,7 @@ redirect_from:
         Optics (optical microresonators)<br>
         Supervisor: <span class="cv-advisor"><a href="https://scholar.google.com/citations?user=tiFit0cAAAAJ&amp;hl=en&amp;inst=2457744612629960019" title="Google Scholar">Prof. Tal Carmon</a> (<a href="https://carmonresonators.github.io/index.php/publication/" title="Lab website">Lab</a>)</span></p>
       </div>
-      <a class="cv-education__logo-link" href="http://en.wikipedia.org/wiki/Tel_Aviv_University" target="_blank" rel="noopener" title="Tel Aviv University">
-        <img class="cv-education__logo" src="/images/logos/tel-aviv-university-logo-cv.png" alt="Tel Aviv University logo" width="190" height="102" loading="lazy" decoding="async">
-      </a>
+      {{ tel_aviv_logo }}
     </section>
 
     <section class="cv-education__item">
@@ -41,9 +51,7 @@ redirect_from:
           <span class="cv-advisor"><a href="https://scholar.google.com/citations?user=Grjz9fgAAAAJ&amp;hl=en&amp;inst=2457744612629960019" title="Google Scholar">Prof. Pengfei Zhang</a> (<a href="https://ioe.sxu.edu.cn/sys/labs6/Publication7/index.htm" title="Lab website">Lab</a>)</span>
         </span></p>
       </div>
-      <a class="cv-education__logo-link" href="https://en.wikipedia.org/wiki/Shanxi_University" target="_blank" rel="noopener" title="Shanxi University">
-        <img class="cv-education__logo" src="/images/logos/shanxi-university-logo-cv.png" alt="Shanxi University logo" width="260" height="88" loading="lazy" decoding="async">
-      </a>
+      {{ shanxi_logo }}
     </section>
 
     <section class="cv-education__item">
@@ -52,30 +60,31 @@ redirect_from:
         <p>Shanxi University<br>
         Taiyuan, China | 2010-09 - 2014-07{% include cv-duration.html start="2010-09" end="2014-07" prefix=" (" suffix=")" %}</p>
       </div>
-      <a class="cv-education__logo-link" href="https://en.wikipedia.org/wiki/Shanxi_University" target="_blank" rel="noopener" title="Shanxi University">
-        <img class="cv-education__logo" src="/images/logos/shanxi-university-logo-cv.png" alt="Shanxi University logo" width="260" height="88" loading="lazy" decoding="async">
-      </a>
+      {{ shanxi_logo }}
     </section>
   </div>
 </details>
-<div class="cv-education-brief">
+<div class="cv-education cv-education-brief">
   <section class="cv-education__item">
     <div class="cv-education__body">
       <h3>Ph.D. Candidate in Optics</h3>
       <p>Tel Aviv University, Israel<br>2021 - Present</p>
     </div>
+    {{ tel_aviv_logo }}
   </section>
   <section class="cv-education__item">
     <div class="cv-education__body">
       <h3>M.Sc. in Optics</h3>
       <p>Shanxi University, China<br>2014 - 2017</p>
     </div>
+    {{ shanxi_logo }}
   </section>
   <section class="cv-education__item">
     <div class="cv-education__body">
       <h3>B.Sc. in Physics</h3>
       <p>Shanxi University, China<br>2010 - 2014</p>
     </div>
+    {{ shanxi_logo }}
   </section>
 </div>
 
