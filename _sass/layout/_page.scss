@@ -1113,6 +1113,16 @@
 .cv-education-toggle summary {
   cursor: pointer;
   width: fit-content;
+  list-style: none;
+}
+
+.cv-education-toggle summary::-webkit-details-marker {
+  display: none;
+}
+
+.cv-education-toggle summary small {
+  font-size: 0.55em;
+  font-weight: normal;
   text-decoration: underline;
 }
 

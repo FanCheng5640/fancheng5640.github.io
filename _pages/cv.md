@@ -10,11 +10,8 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-
 <details class="cv-education-toggle">
-  <summary>Details</summary>
+  <summary><h1 id="education">Education <small>Details</small></h1></summary>
   <div class="cv-education">
     <section class="cv-education__item">
       <div class="cv-education__body">
@@ -81,6 +78,16 @@ Education
     </div>
   </section>
 </div>
+
+<script>
+  (() => {
+    const toggle = document.querySelector(".cv-education-toggle");
+    const brief = document.querySelector(".cv-education-brief");
+    const syncBrief = () => { brief.hidden = toggle.open; };
+    toggle.addEventListener("toggle", syncBrief);
+    syncBrief();
+  })();
+</script>
 
 ## Awards
 <ul class="cv-awards">
