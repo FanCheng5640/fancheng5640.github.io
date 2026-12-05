@@ -400,8 +400,11 @@
   text-transform: uppercase;
 }
 
-.site-news {
-  padding-left: 1.2rem;
+.site-news,
+.research-interests__list,
+.cv-awards,
+.cv-service {
+  padding-inline-start: 1.2rem;
 }
 
 .site-news__item {
@@ -1224,10 +1227,6 @@
     width: 100%;
     max-width: min(var(--cv-education-logo-slot-width), 54vw);
   }
-}
-
-.cv-awards {
-  padding-left: 1.2rem;
 }
 
 .cv-awards__item {
