@@ -62,19 +62,19 @@ redirect_from:
   <section class="cv-education__item">
     <div class="cv-education__body">
       <h3>Ph.D. Candidate in Optics</h3>
-      <p>Tel Aviv University<br>Tel Aviv, Israel | 2021 - Present</p>
+      <p>Tel Aviv University, Israel<br>2021 - Present</p>
     </div>
   </section>
   <section class="cv-education__item">
     <div class="cv-education__body">
       <h3>M.Sc. in Optics</h3>
-      <p>Shanxi University<br>Taiyuan, China | 2014 - 2017</p>
+      <p>Shanxi University, China<br>2014 - 2017</p>
     </div>
   </section>
   <section class="cv-education__item">
     <div class="cv-education__body">
       <h3>B.Sc. in Physics</h3>
-      <p>Shanxi University<br>Taiyuan, China | 2010 - 2014</p>
+      <p>Shanxi University, China<br>2010 - 2014</p>
     </div>
   </section>
 </div>
