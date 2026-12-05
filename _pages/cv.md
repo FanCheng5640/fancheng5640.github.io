@@ -13,51 +13,59 @@ redirect_from:
 Education
 ======
 
-<div class="cv-education">
-  <section class="cv-education__item">
-    <div class="cv-education__body">
-      <h3>Ph.D. Candidate in Optics</h3>
-      <p>School of Electrical and Computer Engineering<br>
-      Tel Aviv University<br>
-      Tel Aviv, Israel | 2021-03 - Present{% include cv-duration.html start="2021-03" end="present" prefix=" (" suffix=")" %}<br>
-      Optics (optical microresonators)<br>
-      Supervisor: <span class="cv-advisor"><a href="https://scholar.google.com/citations?user=tiFit0cAAAAJ&amp;hl=en&amp;inst=2457744612629960019" title="Google Scholar">Prof. Tal Carmon</a> (<a href="https://carmonresonators.github.io/index.php/publication/" title="Lab website">Lab</a>)</span></p>
-    </div>
-    <a class="cv-education__logo-link" href="http://en.wikipedia.org/wiki/Tel_Aviv_University" target="_blank" rel="noopener" title="Tel Aviv University">
-      <img class="cv-education__logo" src="/images/logos/tel-aviv-university-logo-cv.png" alt="Tel Aviv University logo" width="190" height="102" loading="lazy" decoding="async">
-    </a>
-  </section>
+<details class="cv-education-toggle">
+  <summary><span class="cv-education-toggle__expand">Show full education</span><span class="cv-education-toggle__collapse">Show concise education</span></summary>
+  <div class="cv-education">
+    <section class="cv-education__item">
+      <div class="cv-education__body">
+        <h3>Ph.D. Candidate in Optics</h3>
+        <p>School of Electrical and Computer Engineering<br>
+        Tel Aviv University<br>
+        Tel Aviv, Israel | 2021-03 - Present{% include cv-duration.html start="2021-03" end="present" prefix=" (" suffix=")" %}<br>
+        Optics (optical microresonators)<br>
+        Supervisor: <span class="cv-advisor"><a href="https://scholar.google.com/citations?user=tiFit0cAAAAJ&amp;hl=en&amp;inst=2457744612629960019" title="Google Scholar">Prof. Tal Carmon</a> (<a href="https://carmonresonators.github.io/index.php/publication/" title="Lab website">Lab</a>)</span></p>
+      </div>
+      <a class="cv-education__logo-link" href="http://en.wikipedia.org/wiki/Tel_Aviv_University" target="_blank" rel="noopener" title="Tel Aviv University">
+        <img class="cv-education__logo" src="/images/logos/tel-aviv-university-logo-cv.png" alt="Tel Aviv University logo" width="190" height="102" loading="lazy" decoding="async">
+      </a>
+    </section>
 
-  <section class="cv-education__item">
-    <div class="cv-education__body">
-      <h3>M.Sc. in Optics</h3>
-      <p>Shanxi University<br>
-      Taiyuan, China | 2014-09 - 2017-07{% include cv-duration.html start="2014-09" end="2017-07" prefix=" (" suffix=")" %}<br>
-      Optics (optical microresonators)<br>
-      Thesis: <em>Experimental investigation on the coupling between microtoroidal resonators and tapered nanofibers</em><br>
-      <span class="cv-advisors">
-        <span class="cv-advisors__label">Supervisors:</span>
-        <span class="cv-advisor"><a href="https://scholar.google.com/citations?user=DTAaDZAAAAAJ&amp;hl=en&amp;inst=2457744612629960019" title="Google Scholar">Prof. Tiancai Zhang</a></span>
-        <span class="cv-advisors__joiner">and</span>
-        <span class="cv-advisor"><a href="https://scholar.google.com/citations?user=Grjz9fgAAAAJ&amp;hl=en&amp;inst=2457744612629960019" title="Google Scholar">Prof. Pengfei Zhang</a> (<a href="https://ioe.sxu.edu.cn/sys/labs6/Publication7/index.htm" title="Lab website">Lab</a>)</span>
-      </span></p>
-    </div>
-    <a class="cv-education__logo-link" href="https://en.wikipedia.org/wiki/Shanxi_University" target="_blank" rel="noopener" title="Shanxi University">
-      <img class="cv-education__logo" src="/images/logos/shanxi-university-logo-cv.png" alt="Shanxi University logo" width="260" height="88" loading="lazy" decoding="async">
-    </a>
-  </section>
+    <section class="cv-education__item">
+      <div class="cv-education__body">
+        <h3>M.Sc. in Optics</h3>
+        <p>Shanxi University<br>
+        Taiyuan, China | 2014-09 - 2017-07{% include cv-duration.html start="2014-09" end="2017-07" prefix=" (" suffix=")" %}<br>
+        Optics (optical microresonators)<br>
+        Thesis: <em>Experimental investigation on the coupling between microtoroidal resonators and tapered nanofibers</em><br>
+        <span class="cv-advisors">
+          <span class="cv-advisors__label">Supervisors:</span>
+          <span class="cv-advisor"><a href="https://scholar.google.com/citations?user=DTAaDZAAAAAJ&amp;hl=en&amp;inst=2457744612629960019" title="Google Scholar">Prof. Tiancai Zhang</a></span>
+          <span class="cv-advisors__joiner">and</span>
+          <span class="cv-advisor"><a href="https://scholar.google.com/citations?user=Grjz9fgAAAAJ&amp;hl=en&amp;inst=2457744612629960019" title="Google Scholar">Prof. Pengfei Zhang</a> (<a href="https://ioe.sxu.edu.cn/sys/labs6/Publication7/index.htm" title="Lab website">Lab</a>)</span>
+        </span></p>
+      </div>
+      <a class="cv-education__logo-link" href="https://en.wikipedia.org/wiki/Shanxi_University" target="_blank" rel="noopener" title="Shanxi University">
+        <img class="cv-education__logo" src="/images/logos/shanxi-university-logo-cv.png" alt="Shanxi University logo" width="260" height="88" loading="lazy" decoding="async">
+      </a>
+    </section>
 
-  <section class="cv-education__item">
-    <div class="cv-education__body">
-      <h3>B.Sc. in Physics</h3>
-      <p>Shanxi University<br>
-      Taiyuan, China | 2010-09 - 2014-07{% include cv-duration.html start="2010-09" end="2014-07" prefix=" (" suffix=")" %}</p>
-    </div>
-    <a class="cv-education__logo-link" href="https://en.wikipedia.org/wiki/Shanxi_University" target="_blank" rel="noopener" title="Shanxi University">
-      <img class="cv-education__logo" src="/images/logos/shanxi-university-logo-cv.png" alt="Shanxi University logo" width="260" height="88" loading="lazy" decoding="async">
-    </a>
-  </section>
-</div>
+    <section class="cv-education__item">
+      <div class="cv-education__body">
+        <h3>B.Sc. in Physics</h3>
+        <p>Shanxi University<br>
+        Taiyuan, China | 2010-09 - 2014-07{% include cv-duration.html start="2010-09" end="2014-07" prefix=" (" suffix=")" %}</p>
+      </div>
+      <a class="cv-education__logo-link" href="https://en.wikipedia.org/wiki/Shanxi_University" target="_blank" rel="noopener" title="Shanxi University">
+        <img class="cv-education__logo" src="/images/logos/shanxi-university-logo-cv.png" alt="Shanxi University logo" width="260" height="88" loading="lazy" decoding="async">
+      </a>
+    </section>
+  </div>
+</details>
+<ul class="cv-education-brief">
+  <li><strong>Ph.D. Candidate in Optics</strong> &middot; Tel Aviv University, Tel Aviv, Israel &middot; 2021&ndash;Present<br>Optical microresonators</li>
+  <li><strong>M.Sc. in Optics</strong> &middot; Shanxi University, Taiyuan, China &middot; 2014&ndash;2017<br>Optical microresonators</li>
+  <li><strong>B.Sc. in Physics</strong> &middot; Shanxi University, Taiyuan, China &middot; 2010&ndash;2014</li>
+</ul>
 
 ## Awards
 <ul class="cv-awards">

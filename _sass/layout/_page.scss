@@ -1110,6 +1110,26 @@
   display: block;
 }
 
+.cv-education-toggle summary {
+  cursor: pointer;
+  width: fit-content;
+  text-decoration: underline;
+}
+
+.cv-education-toggle__collapse,
+.cv-education-toggle[open] .cv-education-toggle__expand,
+.cv-education-toggle[open] + .cv-education-brief {
+  display: none;
+}
+
+.cv-education-toggle[open] .cv-education-toggle__collapse {
+  display: inline;
+}
+
+.cv-education-brief {
+  margin-top: 0.75em;
+}
+
 .cv-education {
   --cv-education-logo-slot-width: 12.5rem;
   --cv-education-logo-slot-height: 4.3rem;

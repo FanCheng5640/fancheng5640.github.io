@@ -1024,6 +1024,7 @@ let initCvEducationLayout = () => {
   layoutAll();
   window.addEventListener("resize", scheduleLayout);
   groups.forEach((group) => {
+    group.closest("details")?.addEventListener("toggle", layoutAll);
     group.querySelectorAll(".cv-education__logo").forEach((image) => {
       if (!image.complete) {
         image.addEventListener("load", scheduleLayout, { once: true });
