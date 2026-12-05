@@ -61,11 +61,26 @@ Education
     </section>
   </div>
 </details>
-<ul class="cv-education-brief">
-  <li><strong>Ph.D. Candidate in Optics</strong> &middot; Tel Aviv University, Tel Aviv, Israel &middot; 2021&ndash;Present<br>Optical microresonators</li>
-  <li><strong>M.Sc. in Optics</strong> &middot; Shanxi University, Taiyuan, China &middot; 2014&ndash;2017<br>Optical microresonators</li>
-  <li><strong>B.Sc. in Physics</strong> &middot; Shanxi University, Taiyuan, China &middot; 2010&ndash;2014</li>
-</ul>
+<div class="cv-education-brief">
+  <section class="cv-education__item">
+    <div class="cv-education__body">
+      <h3>Ph.D. Candidate in Optics</h3>
+      <p>Tel Aviv University<br>Tel Aviv, Israel | 2021 - Present</p>
+    </div>
+  </section>
+  <section class="cv-education__item">
+    <div class="cv-education__body">
+      <h3>M.Sc. in Optics</h3>
+      <p>Shanxi University<br>Taiyuan, China | 2014 - 2017</p>
+    </div>
+  </section>
+  <section class="cv-education__item">
+    <div class="cv-education__body">
+      <h3>B.Sc. in Physics</h3>
+      <p>Shanxi University<br>Taiyuan, China | 2010 - 2014</p>
+    </div>
+  </section>
+</div>
 
 ## Awards
 <ul class="cv-awards">
