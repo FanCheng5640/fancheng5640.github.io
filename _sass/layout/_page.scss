@@ -1129,6 +1129,8 @@
   text-decoration: underline;
 }
 
+.cv-education-toggle:not([open]) .hide-details,
+.cv-education-toggle[open] .show-details,
 .cv-education-toggle[open] + .cv-education-brief {
   display: none;
 }

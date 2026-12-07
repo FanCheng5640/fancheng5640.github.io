@@ -23,7 +23,7 @@ redirect_from:
 {% endcapture %}
 
 <details class="cv-education-toggle">
-  <summary><h1 id="education">Education <small>Details</small></h1></summary>
+  <summary><h1 id="education">Education <small class="show-details">Show details</small><small class="hide-details">Hide details</small></h1></summary>
   <div class="cv-education">
     <section class="cv-education__item">
       <div class="cv-education__body">
@@ -87,16 +87,6 @@ redirect_from:
     {{ shanxi_logo }}
   </section>
 </div>
-
-<script>
-  (() => {
-    const toggle = document.querySelector(".cv-education-toggle");
-    const brief = document.querySelector(".cv-education-brief");
-    const syncBrief = () => { brief.hidden = toggle.open; };
-    toggle.addEventListener("toggle", syncBrief);
-    syncBrief();
-  })();
-</script>
 
 ## Awards
 <ul class="cv-awards">
