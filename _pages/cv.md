@@ -23,7 +23,7 @@ redirect_from:
 {% endcapture %}
 
 <details class="cv-education-toggle">
-  <summary><h1 id="education">Education <small class="show-details">Show details</small><small class="hide-details">Hide details</small></h1></summary>
+  <summary><h1 id="education">Education <small class="show-details">More</small><small class="hide-details">Less</small></h1></summary>
   <div class="cv-education">
     <section class="cv-education__item">
       <div class="cv-education__body">
