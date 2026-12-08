@@ -956,83 +956,6 @@ let initCvDurations = () => {
   });
 };
 
-let initCvEducationLayout = () => {
-  const groups = document.querySelectorAll(".cv-education");
-  if (groups.length === 0) {
-    return;
-  }
-
-  const measureTextWidth = (body) => {
-    const bodyBox = body.getBoundingClientRect();
-    const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, {
-      acceptNode(node) {
-        return node.textContent.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
-      },
-    });
-    let maxTextRight = bodyBox.left;
-    let hasText = false;
-
-    while (walker.nextNode()) {
-      const range = document.createRange();
-      range.selectNodeContents(walker.currentNode);
-      Array.from(range.getClientRects()).forEach((rect) => {
-        if (rect.width > 1 && rect.height > 1) {
-          hasText = true;
-          maxTextRight = Math.max(maxTextRight, rect.right);
-        }
-      });
-    }
-
-    if (!hasText) {
-      return bodyBox.width;
-    }
-    return maxTextRight - bodyBox.left;
-  };
-
-  const layoutAll = () => {
-    const isSingleColumn = window.matchMedia("(max-width: 520px)").matches;
-    groups.forEach((group) => {
-      group.style.removeProperty("--cv-education-body-width");
-      if (isSingleColumn) {
-        return;
-      }
-
-      const items = Array.from(group.querySelectorAll(".cv-education__item"));
-      const logos = Array.from(group.querySelectorAll(".cv-education__logo-link"));
-      if (items.length === 0 || logos.length === 0) {
-        return;
-      }
-
-      const maxTextWidth = Math.max(...items.map((item) => measureTextWidth(item.querySelector(".cv-education__body"))));
-      const columnGap = parseFloat(window.getComputedStyle(items[0]).columnGap) || 0;
-      const maxLogoWidth = Math.max(...logos.map((logo) => logo.getBoundingClientRect().width));
-      const maxBodyWidth = group.getBoundingClientRect().width - maxLogoWidth - columnGap;
-      if (maxBodyWidth <= 0) {
-        return;
-      }
-
-      group.style.setProperty("--cv-education-body-width", `${Math.ceil(Math.min(maxTextWidth, maxBodyWidth))}px`);
-    });
-  };
-
-  let resizeTimer = null;
-  const scheduleLayout = () => {
-    window.clearTimeout(resizeTimer);
-    resizeTimer = window.setTimeout(layoutAll, 80);
-  };
-
-  layoutAll();
-  window.addEventListener("resize", scheduleLayout);
-  groups.forEach((group) => {
-    group.closest("details")?.addEventListener("toggle", layoutAll);
-    group.querySelectorAll(".cv-education__logo").forEach((image) => {
-      if (!image.complete) {
-        image.addEventListener("load", scheduleLayout, { once: true });
-      }
-    });
-  });
-};
-
 /* ==========================================================================
    Plotly integration script so that Markdown codeblocks will be rendered
    ========================================================================== */
@@ -1114,7 +1037,6 @@ $(document).ready(function () {
   initPublicationListLayout();
   initDismissibleDetails();
   initCvDurations();
-  initCvEducationLayout();
 
   // Follow menu drop down
   $(".author__urls-wrapper > .author__follow-button").on("click", function () {
