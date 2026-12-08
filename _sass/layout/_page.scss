@@ -1139,6 +1139,18 @@
   margin-top: 0.75em;
 }
 
+.cv-education__measurement {
+  position: absolute;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@media (min-width: 520.01px) {
+  .cv-education-brief .cv-education__logo-link {
+    transform: translateX(var(--cv-brief-logo-offset, 0px));
+  }
+}
+
 .cv-education {
   --cv-education-logo-slot-width: 12.5rem;
   --cv-education-logo-slot-height: 4.3rem;

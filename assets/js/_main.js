@@ -956,6 +956,51 @@ let initCvDurations = () => {
   });
 };
 
+function initCvEducationSpacing() {
+  const brief = document.querySelector(".cv-education-brief");
+  const details = document.querySelector(".cv-education-toggle");
+  if (!brief || !details) return;
+
+  const briefBodies = brief.querySelectorAll(".cv-education__body");
+  const expandedBodies = details.querySelectorAll(".cv-education__body");
+  function textExtent(body) {
+    const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT);
+    const range = document.createRange();
+    const left = body.getBoundingClientRect().left;
+    let right = left;
+    while (walker.nextNode()) {
+      const node = walker.currentNode;
+      const length = node.data.trimEnd().length;
+      if (!length) continue;
+      range.setStart(node, 0);
+      range.setEnd(node, length);
+      for (const rect of range.getClientRects()) {
+        right = Math.max(right, rect.right);
+      }
+    }
+    return right - left;
+  }
+
+  function update() {
+    if (details.open || window.matchMedia("(max-width: 520px)").matches) return;
+    briefBodies.forEach((body, index) => {
+      // Measure the expanded text at its actual wrap width while details is closed.
+      const reference = expandedBodies[index].cloneNode(true);
+      reference.classList.add("cv-education__measurement");
+      reference.style.width = body.getBoundingClientRect().width + "px";
+      body.after(reference);
+      const offset = textExtent(body) - textExtent(reference);
+      reference.remove();
+      body.parentElement.style.setProperty("--cv-brief-logo-offset", offset + "px");
+    });
+  }
+
+  update();
+  new ResizeObserver(update).observe(brief);
+  details.addEventListener("toggle", update);
+  document.fonts.ready.then(update);
+}
+
 /* ==========================================================================
    Plotly integration script so that Markdown codeblocks will be rendered
    ========================================================================== */
@@ -1037,6 +1082,7 @@ $(document).ready(function () {
   initPublicationListLayout();
   initDismissibleDetails();
   initCvDurations();
+  initCvEducationSpacing();
 
   // Follow menu drop down
   $(".author__urls-wrapper > .author__follow-button").on("click", function () {
