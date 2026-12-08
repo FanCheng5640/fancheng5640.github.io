@@ -983,16 +983,20 @@ function initCvEducationSpacing() {
 
   function update() {
     if (details.open || window.matchMedia("(max-width: 520px)").matches) return;
+    let widestBrief = 0;
+    let narrowestExpanded = Infinity;
     briefBodies.forEach((body, index) => {
       // Measure the expanded text at its actual wrap width while details is closed.
       const reference = expandedBodies[index].cloneNode(true);
       reference.classList.add("cv-education__measurement");
       reference.style.width = body.getBoundingClientRect().width + "px";
       body.after(reference);
-      const offset = textExtent(body) - textExtent(reference);
+      widestBrief = Math.max(widestBrief, textExtent(body));
+      narrowestExpanded = Math.min(narrowestExpanded, textExtent(reference));
       reference.remove();
-      body.parentElement.style.setProperty("--cv-brief-logo-offset", offset + "px");
     });
+    // Expanded logos share one column, so the shortest text has the largest gap.
+    brief.style.setProperty("--cv-brief-logo-offset", (widestBrief - narrowestExpanded) + "px");
   }
 
   update();
