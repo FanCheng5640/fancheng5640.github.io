@@ -14,8 +14,8 @@ authors: "<strong><u>Fan Cheng</u></strong>, Pengfei Zhang, Xin Wang, and Tianca
 author_entries: [{"name": "Fan Cheng"}, {"name": "Pengfei Zhang", "corresponding": true}, {"name": "Xin Wang"}, {"name": "Tiancai Zhang", "corresponding": true}]
 originalurl: "https://doi.org/10.3788/JQO20172301.0010"
 paperurl: "/files/papers/2017-jqo-microtoroidal-resonators.pdf"
-figure_image: "/files/papers/figures/2017-jqo-microtoroidal-resonators-fig1.png"
-figure_thumb: "/files/papers/figures/2017-jqo-microtoroidal-resonators-fig1-thumb.jpg"
+figure_image: "/files/papers/figures/2017-jqo-microtoroidal-resonators-fig1-panels.png"
+figure_thumb: "/files/papers/figures/2017-jqo-microtoroidal-resonators-fig1-panels-thumb.jpg"
 figure_orientation: wide
 figure_label: "Fig. 1"
 figure_alt: "Figure 1. Experimental setup, coupling geometry, and micrograph of the microtoroidal resonator and tapered nanofiber."
