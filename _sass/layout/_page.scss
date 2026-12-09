@@ -414,7 +414,7 @@
 
 .site-news__item--key {
   color: var(--global-text-color);
-  border-left: 3px solid #b58a00;
+  box-shadow: inset 3px 0 #b58a00;
   background: rgba(255, 213, 79, 0.2);
 }
 
