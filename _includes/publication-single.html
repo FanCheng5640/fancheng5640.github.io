@@ -96,9 +96,7 @@
     {% endif %}
     {% include media-coverage-links.html items=post.media_coverage %}
     {% include video-interview-links.html visualizations=post.visualizations items=post.video_interviews scope=publication_render_scope %}
-    {% if post.venue == "Journal of Quantum Optics" %}
-      <div class="publication__journal-logo-row">{% include jqo-wordmark.html %}</div>
-    {% elsif journal_logo %}
+    {% if journal_logo %}
       <p class="publication__journal-logo-row" aria-label="{{ post.venue | escape }} logo">
         <img class="publication__journal-logo" src="{{ journal_logo | relative_url }}" alt="" loading="lazy" decoding="async" aria-hidden="true">
       </p>

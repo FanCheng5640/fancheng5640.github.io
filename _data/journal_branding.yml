@@ -16,3 +16,6 @@
 - name: "Nature Communications"
   mark: "Nature Communications"
   logo: "/files/papers/figures/logos/nature-communications-logo.png"
+- name: "Journal of Quantum Optics"
+  mark: "Journal of Quantum Optics"
+  logo: "/files/papers/figures/logos/journal-of-quantum-optics-logo.png"
