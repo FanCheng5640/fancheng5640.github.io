@@ -65,7 +65,7 @@ Tel Aviv University, Israel
   <summary>Earlier News</summary>
   <ul class="site-news site-news--older">
     <li class="site-news__item">2018-11: <strong>Co-author paper:</strong> Published in {% include news-publication-meta.html publication=pub_oe_2018 href="/publications/#publication-publication-2018-11-26-nondestructive-measurement-of-nanofiber-diameters-using-microfiber-tip" %}.</li>
-    <li class="site-news__item site-news__item--key">2017: <strong>First-author paper:</strong> Published in {% include news-publication-meta.html publication=pub_jqo_2017 href="/publications/#publication-publication-2017-jqo-microtoroidal-resonators" %}.</li>
+    <li class="site-news__item site-news__item--key">2017-02: <strong>First-author paper:</strong> Published in {% include news-publication-meta.html publication=pub_jqo_2017 href="/publications/#publication-publication-2017-jqo-microtoroidal-resonators" %}.</li>
   </ul>
 </details>
 
