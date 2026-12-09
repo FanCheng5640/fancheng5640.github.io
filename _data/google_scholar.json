@@ -2,15 +2,15 @@
   "profile_url": "https://scholar.google.com/citations?user=cXkaM-MAAAAJ&hl=en",
   "source": "Google Scholar",
   "sync_provider": "google_scholar_html",
-  "updated": "2026-12-08",
-  "last_attempted": "2026-12-08",
+  "updated": "2026-12-09",
+  "last_attempted": "2026-12-09",
   "sync_status": "ok",
   "last_error": "",
   "summary_title": "Google Scholar citations",
   "metrics": {
     "citations": {
-      "all": 68,
-      "recent": 63
+      "all": 69,
+      "recent": 64
     },
     "h_index": {
       "all": 4,
@@ -52,7 +52,7 @@
     },
     {
       "year": 2026,
-      "citations": 29
+      "citations": 30
     }
   ],
   "publication_citations": [
@@ -68,7 +68,7 @@
     {
       "doi": "10.1038/s41467-023-40205-0",
       "title": "Absorption-induced transmission in plasma microphotonics",
-      "citation_count": 11,
+      "citation_count": 12,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXkaM-MAAAAJ&citation_for_view=cXkaM-MAAAAJ:u-x6o8ySG0sC",
       "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8479134549555414394",
       "matched_by": "normalized_title",
