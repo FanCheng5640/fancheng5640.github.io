@@ -6,6 +6,7 @@
   {% assign title = post.title %}
 {% endif %}
 
+{% assign publication_date_format = post.date_format | default: "%Y-%m" %}
 {% assign article_url = post.originalurl | default: post.link %}
 {% assign publication_anchor = post.url | default: post.permalink | slugify %}
 {% assign venue_slug = post.venue | default: "journal" | slugify %}
@@ -70,7 +71,7 @@
     {% endif %}
 
     <p class="publication__meta">
-      {% if post.venue %}<i class="publication__venue">{{ post.venue }}</i>{% endif %}{% if post.date %}{% if post.venue %}, {% endif %}{{ post.date | default: "1900-01-01" | date: "%Y-%m" }}{% endif %}
+      {% if post.venue %}<i class="publication__venue">{{ post.venue }}</i>{% endif %}{% if post.date %}{% if post.venue %}, {% endif %}{{ post.date | default: "1900-01-01" | date: publication_date_format }}{% endif %}
       {% if publication_metric %}
         <span class="publication__badge"{% if impact_badge_title %} title="{{ impact_badge_title | escape }}"{% endif %}>IF {{ publication_metric.impact_factor }}</span>
       {% elsif post.journal_impact_factor and post.journal_impact_factor != 0 %}

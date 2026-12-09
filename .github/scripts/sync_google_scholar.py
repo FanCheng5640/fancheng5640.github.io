@@ -299,7 +299,7 @@ def parse_scholar_publications(page: str) -> list[dict]:
             continue
 
         cites_match = re.search(
-            r'<td class="gsc_a_c"><a href="([^"]*)" class="gsc_a_ac[^"]*">(.*?)</a></td>',
+            r'<td class="gsc_a_c"><a href="([^"]*)" class="gsc_a_ac[^"]*">(.*?)</a>',
             row,
             flags=re.S,
         )

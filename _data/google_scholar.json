@@ -9,8 +9,8 @@
   "summary_title": "Google Scholar citations",
   "metrics": {
     "citations": {
-      "all": 69,
-      "recent": 64
+      "all": 74,
+      "recent": 66
     },
     "h_index": {
       "all": 4,
@@ -24,15 +24,15 @@
   "citations_by_year": [
     {
       "year": 2019,
-      "citations": 1
+      "citations": 2
     },
     {
       "year": 2020,
-      "citations": 3
+      "citations": 5
     },
     {
       "year": 2021,
-      "citations": 0
+      "citations": 1
     },
     {
       "year": 2022,
@@ -44,7 +44,7 @@
     },
     {
       "year": 2024,
-      "citations": 13
+      "citations": 14
     },
     {
       "year": 2025,
@@ -56,6 +56,15 @@
     }
   ],
   "publication_citations": [
+    {
+      "doi": "10.3788/JQO20172301.0010",
+      "title": "Experimental investigation on the coupling process between microtoroidal resonators and tapered nanofibers",
+      "citation_count": 5,
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXkaM-MAAAAJ&citation_for_view=cXkaM-MAAAAJ:hqOjcs7Dif8C",
+      "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5014580322635764891,17321830178559949404",
+      "matched_by": "normalized_title",
+      "source_title": "Experimental investigation on the coupling process between microtoroidal resonators and tapered nanofibers"
+    },
     {
       "doi": "10.1364/oe.26.031500",
       "title": "Nondestructive measurement of nanofiber diameters using microfiber tip",
