@@ -19,7 +19,7 @@ figure_thumb: "/files/papers/figures/2017-jqo-microtoroidal-resonators-fig1-pane
 figure_orientation: wide
 figure_label: "Fig. 1"
 figure_alt: "Figure 1. Experimental setup, coupling geometry, and micrograph of the microtoroidal resonator and tapered nanofiber."
-pdf_source: "https://ioe.sxu.edu.cn/papers/fujian/2017/lzgxxb.23%281%29%2C74%282017%29.pdf"
+pdf_source: "https://ioe.sxu.edu.cn/lab4/pdf_files/2017_LGXB_ChenF.pdf"
 citation: "Fan Cheng, Pengfei Zhang, Xin Wang, and Tiancai Zhang (2017). Experimental investigation on the coupling process between microtoroidal resonators and tapered nanofibers. Journal of Quantum Optics, 23(1), 74–81."
 work_type: "journal-article"
 ---
