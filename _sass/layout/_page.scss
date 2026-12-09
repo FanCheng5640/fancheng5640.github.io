@@ -615,6 +615,21 @@
   white-space: nowrap;
 }
 
+// Typography and background sampled from the journal's CNKI masthead.
+.jqo-wordmark {
+  display: inline-block;
+  padding: 0.08em 0.24em;
+  background: linear-gradient(110deg, #021341, #001849);
+  color: #fff;
+  font-family: Verdana, Arial, "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-size: 1em;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.22;
+  text-transform: none;
+  white-space: nowrap;
+}
+
 .site-news__wordmark-part {
   display: inline-block;
   line-height: 1;
