@@ -412,6 +412,7 @@
 }
 
 .publication__item {
+  scroll-margin-top: 5.2rem;
   position: relative;
   overflow: hidden;
   margin-bottom: 1.45rem;
@@ -950,25 +951,6 @@ p.publication__authors a.publication__author-link:focus {
 
 .publication__copy-status--inline {
   min-width: 0;
-}
-
-.publication__item:target {
-  border-color: #ffc20a;
-  background: #fff7d6;
-  box-shadow: 0 0 0 0.16rem rgba(255, 194, 10, 0.32);
-  scroll-margin-top: 5.2rem;
-}
-
-.publication__item:target:hover,
-.publication__item:target:focus-within {
-  background: #ffeaa0;
-  box-shadow: 0 0 0 0.22rem rgba(255, 194, 10, 0.5);
-}
-
-.publication__item--all-section:target:hover .publication__title,
-.publication__item--all-section:target:focus-within .publication__title {
-  background: #ffeaa0;
-  border-bottom-color: #e0c45d;
 }
 
 .page__content h2:target,
