@@ -12,7 +12,7 @@ venue: "Journal of Quantum Optics"
 authors: "<strong><u>Fan Cheng</u></strong>, Pengfei Zhang, Xin Wang, and Tiancai Zhang"
 author_entries: [{"name": "Fan Cheng"}, {"name": "Pengfei Zhang", "corresponding": true}, {"name": "Xin Wang"}, {"name": "Tiancai Zhang", "corresponding": true}]
 originalurl: "https://lzgx.cbpt.cnki.net/portal/journal/portal/client/paper/0b97ea5733b7f28a4ec7de9503b8ee3f"
-paperurl: "/files/papers/2017-jqo-microtoroidal-resonators.pdf"
+paperurl: "https://ioe.sxu.edu.cn/lab4/pdf_files/2017_LGXB_ChenF.pdf"
 figure_image: "/files/papers/figures/2017-jqo-microtoroidal-resonators-fig1-panels.png"
 figure_thumb: "/files/papers/figures/2017-jqo-microtoroidal-resonators-fig1-panels-thumb.jpg"
 figure_orientation: wide
