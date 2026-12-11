@@ -2,8 +2,8 @@
   "profile_url": "https://scholar.google.com/citations?user=cXkaM-MAAAAJ&hl=en",
   "source": "Google Scholar",
   "sync_provider": "google_scholar_html",
-  "updated": "2026-12-10",
-  "last_attempted": "2026-12-10",
+  "updated": "2026-12-11",
+  "last_attempted": "2026-12-11",
   "sync_status": "ok",
   "last_error": "",
   "summary_title": "Google Scholar citations",
@@ -56,6 +56,15 @@
     }
   ],
   "publication_citations": [
+    {
+      "doi": "10.3788/jqo20172301.0010",
+      "title": "Experimental Investigation on the Coupling Process between Microtoroidal Resonators and Tapered Nanofibers",
+      "citation_count": 5,
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=cXkaM-MAAAAJ&citation_for_view=cXkaM-MAAAAJ:hqOjcs7Dif8C",
+      "citations_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5014580322635764891,17321830178559949404",
+      "matched_by": "normalized_title",
+      "source_title": "Experimental investigation on the coupling process between microtoroidal resonators and tapered nanofibers"
+    },
     {
       "doi": "10.3788/JQO20172301.0010",
       "title": "Experimental investigation on the coupling process between microtoroidal resonators and tapered nanofibers",
