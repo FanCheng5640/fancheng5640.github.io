@@ -473,13 +473,14 @@ def load_existing_publications() -> dict:
         return existing
 
     for path in OUTPUT_DIR.glob("*.md"):
-        if not is_generated_publication(path):
-            continue
         text = path.read_text(encoding="utf-8")
         front_lines, body = split_front_matter(text)
         metadata = scalar_front_matter_values(front_lines)
         doi = metadata.get("doi", "").lower()
         if doi:
+            # A manually curated entry takes precedence over an older synced copy.
+            if doi in existing and not existing_bool(existing[doi]["metadata"], "orcid_sync"):
+                continue
             existing[doi] = {
                 "path": path,
                 "front_lines": front_lines,
@@ -539,6 +540,8 @@ def publication_record(
         return None
     existing_publication = existing_publications.get(doi.lower())
     existing_metadata = existing_publication.get("metadata", {}) if existing_publication else {}
+    if existing_publication and not existing_bool(existing_metadata, "orcid_sync"):
+        return None
     title = summary["title"]["title"]["value"].strip()
     date = date_from_orcid(summary.get("publication-date"))
     journal = text_value(summary.get("journal-title"), "")
