@@ -2,15 +2,15 @@
   "profile_url": "https://scholar.google.com/citations?user=cXkaM-MAAAAJ&hl=en",
   "source": "Google Scholar",
   "sync_provider": "google_scholar_html",
-  "updated": "2026-12-15",
-  "last_attempted": "2026-12-15",
+  "updated": "2026-12-16",
+  "last_attempted": "2026-12-16",
   "sync_status": "ok",
   "last_error": "",
   "summary_title": "Google Scholar citations",
   "metrics": {
     "citations": {
-      "all": 74,
-      "recent": 66
+      "all": 75,
+      "recent": 67
     },
     "h_index": {
       "all": 4,
@@ -48,11 +48,11 @@
     },
     {
       "year": 2025,
-      "citations": 18
+      "citations": 17
     },
     {
       "year": 2026,
-      "citations": 30
+      "citations": 32
     }
   ],
   "publication_citations": [
