@@ -10,7 +10,7 @@
   "metrics": {
     "citations": {
       "all": 75,
-      "recent": 66
+      "recent": 67
     },
     "h_index": {
       "all": 4,
@@ -53,6 +53,10 @@
     {
       "year": 2026,
       "citations": 32
+    },
+    {
+      "year": 2027,
+      "citations": 2
     }
   ],
   "publication_citations": [
